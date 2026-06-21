@@ -1,4 +1,4 @@
-# 🔐 Cybersecurity Tools & Commands — Reference Guide
+#  Cybersecurity Tools & Commands — Reference Guide
 
 > A structured, professional reference guide covering essential cybersecurity tools, commands, and switches used in ethical hacking and penetration testing.
 
@@ -8,13 +8,13 @@
 
 > **Content & Research:** All tool data, commands, switches, and categorization in this guide were compiled and written by the repository author based on personal study and hands-on learning.
 >
-> **PDF Formatting:** The PDF version of this guide was formatted and designed with the assistance of **Claude AI by Anthropic** — used strictly as a layout and formatting tool. No AI-generated security content is included.
+> **README Formatting:** The README version of this guide was formatted and designed with the assistance of **Claude AI by Anthropic** — used strictly as a layout and formatting tool. No AI-generated security content is included.
 >
 > This repository is intended **solely for educational purposes and authorized security testing.**
 
 ---
 
-## 📋 Table of Contents
+##  Table of Contents
 
 - [About](#about)
 - [Categories Covered](#categories-covered)
@@ -153,7 +153,7 @@ This guide is a quick-reference cheat sheet for cybersecurity professionals, stu
 1. **Students** — Use this as a study reference for CEH, OSCP, CompTIA Security+, or any ethical hacking certification.
 2. **Pentesters** — Quick-lookup during authorized engagements for command syntax and tool selection.
 3. **CTF Players** — Reference for choosing the right tool per challenge category.
-4. **PDF Version** — Download the formatted PDF from this repository for offline use or LinkedIn sharing.
+4. **README Version** — Download the formatted README from this repository for offline use or LinkedIn sharing.
 
 ---
 
@@ -179,4 +179,4 @@ This guide is a quick-reference cheat sheet for cybersecurity professionals, stu
 
 ---
 
-*PDF designed with formatting assistance from Claude AI (Anthropic). All security content researched and compiled by the repository author.*
+*README designed with formatting assistance from Claude AI (Anthropic). All security content researched and compiled by the repository author.*
